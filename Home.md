@@ -1,1 +1,6 @@
-Welcome to the jetson_wiki wiki!
+#Jetson TX1 Wiki
+## はじめに
+このwikiは**Jetson TX1**を導入した時の備忘録として作成したWikiです。
+私たちが行ってきたことを主に書いています。
+エラーが出たところはその都度、付記していきます。
+参考になれば幸いです。
