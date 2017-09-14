@@ -12,5 +12,6 @@
 ## Jetpackをダウンロード
 [ここ](https://developer.nvidia.com/embedded/jetpack)で最新版、もしくは[Jetson ダウンロードセンター](https://developer.nvidia.com/embedded/downloads)から仕様にあったJetpackをダウンロードします。
 
+![](picture/downloadcenter.png) ![](picture/where_jetpack.png)
 
 今回使用したJetpackはJetpack 3.1
