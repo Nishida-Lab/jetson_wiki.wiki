@@ -12,6 +12,14 @@
 ## Jetpackをダウンロード
 [ここ](https://developer.nvidia.com/embedded/jetpack)で最新版、もしくは[Jetson ダウンロードセンター](https://developer.nvidia.com/embedded/downloads)から仕様にあったJetpackをダウンロードします。
 
-![](picture/downloadcenter.png) ![](picture/where_jetpack.png)
+|今回使用したJetpack | ダウンロードセンター |
+|--------|--------|
+|    ![](picture/jetpack3.png) |![](picture/downloadcenter.png) |
 
 今回使用したJetpackはJetpack 3.1
+これでTX1にubuntu 16.04をインストールします。
+
+
+## 母艦PC側の準備
+
+ダウンロードした```JetPack-*.run```に実行権限を与えます。

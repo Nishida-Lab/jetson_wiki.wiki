@@ -23,6 +23,4 @@ TX1本体を袋から取り出します。
 
 この次はJetpackをセットアップするためにパソコン側でJetPackの準備をします。
 
-<div style="text-align: right;">
-<a herf="https://github.com/Nishida-Lab/jetson_wiki/wiki/jetpack_setup">Jetpackのセットアップ</a>
-</div>
+次→[Jetpackのセットアップ](https://github.com/Nishida-Lab/jetson_wiki/wiki/jetpack_setup)
