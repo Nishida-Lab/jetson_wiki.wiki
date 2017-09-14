@@ -1,6 +1,6 @@
 # TX1の箱を開ける
 何はともあれここからスタートです。
-コネクタの説明だけなので大丈夫な方は次のページヘ
+コネクタの説明だけなので大丈夫な方は[次のページ](jetpack_setup.md)ヘ
 ![TX1の箱](picture/closed_box.jpg)
 
 ## 箱に入っているもの
@@ -22,3 +22,7 @@ TX1本体を袋から取り出します。
 ![](picture/conectors.png)
 
 この次はJetpackをセットアップするためにパソコン側でJetPackの準備をします。
+
+<div style="text-align: right;">
+<a herf="jetpack_setup.md">Jetpackのセットアップ</a>
+</div>
