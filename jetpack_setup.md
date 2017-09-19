@@ -21,5 +21,16 @@
 
 
 ## 母艦PC側の準備
-
 ダウンロードした```JetPack-*.run```に実行権限を与えます。
+実行すると様々なファイルがその場に展開されるので，まず```~/Jetpack/```などのディレクトリを作り，その中で実行して下さい．
+
+実行例:
+```bash
+$ mkdir ~/Jetpack && mv ~/Downloads/JetPack-*.run ~/Jetpack
+$ sudo chmod +x JetPack-*.run
+```
+
+実行権限を与えた後に実行します．
+```bash
+$ ./JetPack-*.run
+```
